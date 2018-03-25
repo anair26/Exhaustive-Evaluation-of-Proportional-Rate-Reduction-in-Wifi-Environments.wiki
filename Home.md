@@ -7,3 +7,8 @@
 * Completed the setup of GitHub repo for this project.
 * Read RFC(6937) Proportional Rate Reduction for TCP.
 
+### Week 2 (Mar 19 - 25, 2018)
+
+* Discussed about PRR(Proportional Rate Reduction) with Vyom.
+* Started looking into code.
+
