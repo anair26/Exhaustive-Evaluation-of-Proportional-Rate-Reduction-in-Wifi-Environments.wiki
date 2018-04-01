@@ -12,3 +12,6 @@
 * Discussed about PRR(Proportional Rate Reduction) with Vyom.
 * Started looking into code.
 
+### Week 3 (Mar 26 - 01 Apr, 2018)
+
+* Started to analyze various scenarios/typologies.
