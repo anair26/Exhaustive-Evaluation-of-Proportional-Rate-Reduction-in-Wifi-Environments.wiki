@@ -14,4 +14,4 @@
 
 ### Week 3 (Mar 26 - 01 Apr, 2018)
 
-* Started to analyze various scenarios/typologies.
+* Started to analyze various scenarios/topologies.
