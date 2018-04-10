@@ -15,3 +15,7 @@
 ### Week 3 (Mar 26 - 01 Apr, 2018)
 
 * Started to analyze various scenarios/topologies.
+
+### Week 4 (Apr 02 - 10 , 2018)
+* Added topology including error rate code in it.
+
